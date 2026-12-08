@@ -1,0 +1,12 @@
+*.exe
+*.out
+*.o
+*.pdb
+*.ilk
+*.tmp
+*.log
+*.bak
+.vsode/
+.DS_Store
+Thumbs.db
+desktop.ini
